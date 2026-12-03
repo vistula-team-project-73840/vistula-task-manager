@@ -17,9 +17,9 @@ A simple task manager built with plain HTML, CSS and JavaScript, hosted on GitHu
 - **Repository:** https://github.com/vistula-team-project-73840/vistula-task-manager
 
 ## Pull Requests
-Team partner: student 73824 (vistula-team-project-73824)
-My Pull Request to my partner's repository (merged): https://github.com/vistula-team-project-73824/vistula-task-manager/pull/1
-My partner's Pull Request to this repository (merged): https://github.com/vistula-team-project-73840/vistula-task-manager/pull/1
+- **Team partner:** student 73824 (vistula-team-project-73824)
+- **My Pull Request to my partner's repository (merged):** https://github.com/vistula-team-project-73824/vistula-task-manager/pull/1
+- **My partner's Pull Request to this repository (merged):** https://github.com/vistula-team-project-73840/vistula-task-manager/pull/1
 
 ## Features
 
